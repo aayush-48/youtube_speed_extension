@@ -6,7 +6,7 @@ A lightweight Chrome/Edge extension that allows you to control the playback spee
 
 ## ⚙️ Features
 
-- 🎛️ Popup with speed controls (e.g. 0.5x, 1x, 1.5x, 2x)
+- 🎛️ Popup with speed controls between 1x to 10x
 - 🛠️ Injects a content script (`content.js`) to manipulate the YouTube player
 - 📦 Minimal dependencies and simple manifest configuration
 
