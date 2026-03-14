@@ -77,6 +77,13 @@
       margin-top: 8px;
     }
 
+    .shortcut-label {
+      margin-top: 10px;
+      font-size: 12px;
+      line-height: 1.4;
+      opacity: 0.9;
+    }
+
   </style>
 </head>
 <body>
@@ -88,14 +95,16 @@
       <input 
         type="number"
         id="speed"
-        min="1"
-        max="10"
-        step="1"
+        min="0.1"
+        max="16"
+        step="0.1"
         value="1"
         required
       />
 
       <button type="submit">Apply Speed</button>
+
+      <div class="shortcut-label">On YouTube, type a speed like 1.5 and press Enter.</div>
 
     </form>
   </div>
